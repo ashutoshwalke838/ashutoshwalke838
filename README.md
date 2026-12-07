@@ -1,3 +1,5 @@
+
+![GitHub Banner](github-banner.png.png)
 # Hi, I'm Ashutosh Walke 👋
 
 🎓 B.Sc. Information Technology Student
