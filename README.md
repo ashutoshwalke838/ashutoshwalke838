@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Ashutosh Walke 👋
 
-<!--
-**ashutoshwalke838/ashutoshwalke838** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Sc. Information Technology Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Currently learning Data Analytics and Software Development
+- 💡 Interested in Java, Python and Web Development
+- 📊 Learning Power BI and SQL
+- 🤝 Always ready to learn new technologies
+
+### 🛠️ Technical Skills
+- **Programming:** Java, Python
+- **Database:** MySQL, SQL
+- **Data Visualization:** Power BI
+- **Web Technologies:** HTML
+- **Tools:** Git, GitHub, MS Office
+
+### 📌 Projects
+- **Quick Chat Application** – Real-time messaging application.
+
+### 🎯 Career Goal
+To become a skilled Software Engineer and contribute to real-world projects.
+
+### 📫 Connect With Me
+- GitHub: https://github.com/ashutoshwalke838
+
+---
+
+⭐ Thanks for visiting my profile!
