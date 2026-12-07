@@ -24,8 +24,10 @@
 To become a skilled Software Engineer and contribute to real-world projects.
 
 ### 📫 Connect With Me
-- GitHub: https://github.com/ashutoshwalke838
 
+- 💼 LinkedIn: [Ashutosh Walke](https://www.linkedin.com/in/ashutosh-walke-5ba3a7351)
+- 🐙 GitHub: [ashutoshwalke838](https://github.com/ashutoshwalke838)
+- 📧 Email: ashutshwalke9850@gmail.com
 ---
 
 ⭐ Thanks for visiting my profile!
