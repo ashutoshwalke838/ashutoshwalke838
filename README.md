@@ -40,4 +40,10 @@ To become a skilled Software Engineer and contribute to real-world projects.
 - 📧 Email: ashutshwalke9850@gmail.com
 ---
 
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ashutoshwalke838&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ashutoshwalke838&layout=compact&theme=tokyonight)
+
 ⭐ Thanks for visiting my profile!
