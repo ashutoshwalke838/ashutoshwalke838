@@ -1,4 +1,4 @@
-
+![GitHub Banner](github-banner.png.png)
 
 # Hi, I'm Ashutosh Walke 👋
 
