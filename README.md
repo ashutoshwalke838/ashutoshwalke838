@@ -28,7 +28,7 @@
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
 ### 📌 Projects
-- **Quick Chat Application** – Real-time messaging application.
+- 💬 [Quick Chat Application](https://github.com/ashutoshwalke838/Quick-Chat-Application) – Real-time messaging application.
 
 ### 🎯 Career Goal
 To become a skilled Software Engineer and contribute to real-world projects.
